@@ -1,0 +1,9 @@
+SJS:
+  Flow:
+    MCP:
+      server:
+        mcp:
+          featureSets:
+            nodeType: \SJS\Neos\MCP\FeatureSet\CRLegacy\NodeTypeFeatureSet
+            content: \SJS\Neos\MCP\FeatureSet\CRLegacy\ContentFeatureSet
+            document: \SJS\Neos\MCP\FeatureSet\CRLegacy\DocumentFeatureSet

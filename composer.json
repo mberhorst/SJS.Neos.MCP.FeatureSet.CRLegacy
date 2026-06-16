@@ -1,0 +1,22 @@
+{
+    "name": "sjs/neos-mcp-feature-set-crlegacy",
+    "type": "neos-package",
+    "description": "SJS.Neos.MCP Feature Set for the Content Repository in Neos 8",
+    "license": "AGPL-3.0-or-later",
+    "require": {
+        "neos/neos": "^8.0",
+        "sjs/flow-mcp": "^1.0",
+        "sjs/neos-mcp": "^1.0",
+        "sjs/neos-mcp-feature-set-neoslegacy": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "SJS\\Neos\\MCP\\FeatureSet\\CRLegacy\\": "Classes"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SJS\\Neos\\MCP\\FeatureSet\\CRLegacy\\Tests\\": "Tests"
+        }
+    }
+}
